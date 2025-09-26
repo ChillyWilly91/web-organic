@@ -1,0 +1,75 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-thumb {
+    background: darkgray;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: lightgray;
+}
+
+/* Crimson Text Regular 400 Woff */
+@font-face {
+    font-family: 'Crimson Text';
+    src: url(/fonts/CrimsonText-Regular.woff) format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Crimson Text Semi-bold 600 Woff */
+@font-face {
+    font-family: 'Crimson Text';
+    src: url(/fonts/CrimsonText-SemiBold.woff) format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Crimson Text Bold 900 Woff */
+@font-face {
+    font-family: 'Crimson Text';
+    src: url(/fonts/CrimsonText-Bold.woff) format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+/* Crimson Text Regular 400 Woff2 */
+@font-face {
+    font-family: 'Crimson Text';
+    src: url(/fonts/CrimsonText-Regular.woff2) format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* Crimson Text Semi-bold 600 Woff2 */
+@font-face {
+    font-family: 'Crimson Text';
+    src: url(/fonts/CrimsonText-SemiBold.woff2) format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Crimson Text Bold 900 Woff2 */
+@font-face {
+    font-family: 'Crimson Text';
+    src: url(/fonts/CrimsonText-Bold.woff2) format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
